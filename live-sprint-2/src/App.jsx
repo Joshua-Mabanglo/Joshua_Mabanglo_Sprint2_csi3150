@@ -22,19 +22,19 @@ function App() {
 
     selectedCourses.push(course);
 
-    // I don't know what specific code to write, but it's clear that
+    // I don't know what specific code to write to fix the add error, but it's clear that
     // this function is not updating the selectedCourses state properly.
     // I believe the solution has to do with using a .map() function and using the 3 dots (...)
     // to append the previous entries of the array.
     setSelectedCourses(selectedCourses);
+  }
 
-    function handleRemoveCourse(courseId) {
-      setSelectedCourses((courses) =>
-        courses.filter((course) => {
-          course.id !== courseId;
-        })
-      );
-    }
+  function handleRemoveCourse(courseId) {
+    setSelectedCourses((courses) =>
+      courses.filter((course) => {
+        course.id !== courseId;
+      })
+    );
   }
 
   return (
